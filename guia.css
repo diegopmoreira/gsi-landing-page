@@ -88,3 +88,20 @@ aside,.price{padding:24px}
 html{scroll-padding-bottom:88px}
 footer{padding-bottom:100px}
 }
+.experience{border-left:3px solid var(--clay);padding-left:16px}
+.example{border-bottom:1px solid var(--line)}
+.example h2,#materiais h2{font-size:clamp(36px,4vw,56px);text-wrap:balance}
+.shelf{display:flex;align-items:center;justify-content:center;gap:5%;padding:28px 0}
+.shelf img{width:43%;height:auto;max-width:218px;border-radius:5px;box-shadow:0 12px 24px #192f3326}
+.shelf img:first-child{transform:translateY(-10px) rotate(-4deg)}
+.shelf img:last-child{transform:translateY(10px) rotate(4deg)}
+#materiais summary{border-top:1px solid var(--line)}
+.quote blockquote{font-size:clamp(28px,3vw,42px);line-height:1.22}
+@media(max-width:790px){
+ .example,.padded,.tint,.quote{padding-block:40px}
+ .shelf{padding:20px 0}
+ #checkout{gap:12px}
+ #checkout li{margin:10px 0}
+ .price{padding:20px}
+ .price .btn{padding-inline:12px}
+}
